@@ -19,7 +19,6 @@ I'm also starting my journey in Front-End Development and building my skills ste
 - JavaScript
 
 ### 📫 Connect With Me
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/mahmoud-elsaeed-a23174452)
-
+- LinkedIn: (www.linkedin.com/in/mahmoud-elsaeed-a23174452)
 ---
 *Always learning, building, and improving.*
